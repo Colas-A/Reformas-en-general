@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://colas-a.github.io/Reformas-en-general/sitemap.xml
+Sitemap: https://www.reformasengeneralalcala.es/sitemap.xml
